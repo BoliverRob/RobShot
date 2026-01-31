@@ -1,0 +1,58 @@
+/* App */
+"app.tagline" = "Lightning-fast screenshots";
+
+/* Capture */
+"capture.title" = "CAPTURE";
+"capture.area" = "Area";
+"capture.window" = "Window";
+"capture.fullscreen" = "Fullscreen";
+
+/* Modes */
+"mode.snap" = "Snap Mode";
+"mode.pause" = "Pause Mode";
+"mode.snap.description" = "Snap Mode: capture → clipboard instantly";
+"mode.pause.button" = "Capture & Edit";
+
+/* History */
+"history.title" = "RECENT";
+"history.empty" = "No captures yet";
+"history.openFolder" = "Open captures folder";
+
+/* Actions */
+"action.copy" = "Copy";
+"action.copied" = "Copied!";
+"action.edit" = "Edit";
+"action.copyClipboard" = "Copy to Clipboard";
+"action.save" = "Save to File";
+"action.showInFinder" = "Show in Finder";
+"action.quit" = "Quit";
+"action.settings" = "Settings";
+
+/* Editor */
+"editor.title" = "Edit Screenshot";
+"editor.tools" = "TOOLS";
+"editor.background" = "BACKGROUND";
+"editor.style" = "STYLE";
+"editor.format" = "FORMAT";
+"editor.corners" = "Corners";
+"editor.shadow" = "Shadow";
+"editor.padding" = "Padding";
+
+/* Settings */
+"settings.general" = "General";
+"settings.shortcuts" = "Shortcuts";
+"settings.about" = "About";
+"settings.launchAtLogin" = "Launch at login";
+"settings.playSounds" = "Play sounds";
+"settings.showPreview" = "Show preview after capture";
+"settings.previewDuration" = "Preview duration";
+"settings.saveToFolder" = "Auto-save to folder";
+"settings.defaultMode" = "Default mode";
+"settings.saveLocation" = "Save location";
+"settings.change" = "Change...";
+"settings.shortcuts.snap" = "Snap Mode (Quick)";
+"settings.shortcuts.pause" = "Pause Mode (Edit)";
+"settings.shortcuts.hint" = "Hold ⌥ (Option) when capturing to temporarily switch modes";
+
+/* About */
+"about.description" = "A beautiful, lightning-fast screenshot tool for developers and creators.";

@@ -1,0 +1,58 @@
+/* App */
+"app.tagline" = "Screenshots ultrarrápidos";
+
+/* Capture */
+"capture.title" = "CAPTURAR";
+"capture.area" = "Área";
+"capture.window" = "Janela";
+"capture.fullscreen" = "Tela cheia";
+
+/* Modes */
+"mode.snap" = "Modo Snap";
+"mode.pause" = "Modo Pausa";
+"mode.snap.description" = "Modo Snap: captura → clipboard instantâneo";
+"mode.pause.button" = "Capturar & Editar";
+
+/* History */
+"history.title" = "RECENTES";
+"history.empty" = "Nenhuma captura ainda";
+"history.openFolder" = "Abrir pasta de capturas";
+
+/* Actions */
+"action.copy" = "Copiar";
+"action.copied" = "Copiado!";
+"action.edit" = "Editar";
+"action.copyClipboard" = "Copiar para Clipboard";
+"action.save" = "Salvar Arquivo";
+"action.showInFinder" = "Mostrar no Finder";
+"action.quit" = "Sair";
+"action.settings" = "Ajustes";
+
+/* Editor */
+"editor.title" = "Editar Screenshot";
+"editor.tools" = "FERRAMENTAS";
+"editor.background" = "FUNDO";
+"editor.style" = "ESTILO";
+"editor.format" = "FORMATO";
+"editor.corners" = "Cantos";
+"editor.shadow" = "Sombra";
+"editor.padding" = "Espaçamento";
+
+/* Settings */
+"settings.general" = "Geral";
+"settings.shortcuts" = "Atalhos";
+"settings.about" = "Sobre";
+"settings.launchAtLogin" = "Abrir ao iniciar";
+"settings.playSounds" = "Tocar sons";
+"settings.showPreview" = "Mostrar preview após captura";
+"settings.previewDuration" = "Duração do preview";
+"settings.saveToFolder" = "Salvar automaticamente na pasta";
+"settings.defaultMode" = "Modo padrão";
+"settings.saveLocation" = "Local de salvamento";
+"settings.change" = "Alterar...";
+"settings.shortcuts.snap" = "Modo Snap (Rápido)";
+"settings.shortcuts.pause" = "Modo Pausa (Editar)";
+"settings.shortcuts.hint" = "Segure ⌥ (Option) ao capturar para trocar de modo temporariamente";
+
+/* About */
+"about.description" = "Uma ferramenta de screenshots bonita e ultrarrápida para desenvolvedores e criadores.";
